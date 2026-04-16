@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F0F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvNumeroPedido"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pedido nº: 1001"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <EditText
+                android:id="@+id/etBuscaPedido"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Código do pedido"
+                android:inputType="number" />
+
+            <Button
+                android:id="@+id/btnBuscarPedido"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUSCAR" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#CCCCCC"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/etItemNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Descrição do Produto"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/etItemValor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Valor Unitário"
+            android:inputType="numberDecimal" />
+
+        <EditText
+            android:id="@+id/etItemQtd"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantidade"
+            android:inputType="number" />
+
+        <Button
+            android:id="@+id/btnAdicionarItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ADICIONAR ITEM"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvListaItens"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Itens:\n"
+            android:background="#FFFFFF"
+            android:padding="10dp"
+            android:layout_marginTop="20dp"
+            android:minLines="5" />
+
+        <TextView
+            android:id="@+id/tvTotalFinal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: R$ 0.00"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:textColor="#2E7D32" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="20dp">
+
+            <Button
+                android:id="@+id/btnCalcularVista"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="À VISTA (-5%)"
+                android:layout_marginRight="5dp" />
+
+            <Button
+                android:id="@+id/btnCalcularPrazo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="À PRAZO (+5%)" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/etParcelas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de parcelas (ex: 3)"
+            android:inputType="number"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/tvListaParcelas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Parcelas:\n"
+            android:background="#E8EAF6"
+            android:padding="10dp"
+            android:layout_marginTop="5dp" />
+
+        <Button
+            android:id="@+id/btnFinalizarPedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="CONCLUIR PEDIDO"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#004BA0"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

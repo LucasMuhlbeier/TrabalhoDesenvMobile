@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CADASTRO DE CLIENTE"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/etNomeCliente"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Nome do Cliente"
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="15dp" />
+
+    <EditText
+        android:id="@+id/etCpfCliente"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="CPF do Cliente"
+        android:inputType="number"
+        android:padding="12dp"
+        android:background="@android:drawable/editbox_background"
+        android:layout_marginBottom="30dp" />
+
+    <Button
+        android:id="@+id/btnSalvarCliente"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Salvar Cliente"
+        android:backgroundTint="#0D47A1"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
